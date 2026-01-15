@@ -1,10 +1,18 @@
+<div align="center">
+
+![Sorting Visualizer](https://socialify.git.ci/parsa-faraji/sorting-visualizer/image?description=1&font=Inter&language=1&name=1&owner=1&pattern=Floating%20Cogs&theme=Dark)
+
 # Sorting Algorithm Visualizer
 
 An interactive visualization tool for understanding how different sorting algorithms work. Watch algorithms sort arrays in real-time with beautiful animations.
 
-![Sorting Visualizer](https://img.shields.io/badge/Algorithms-Visualization-purple)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge&logo=github)](https://parsa-faraji.github.io/sorting-visualizer)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+
+</div>
+
+---
 
 ## Features
 
@@ -34,7 +42,7 @@ An interactive visualization tool for understanding how different sorting algori
 
 ## Demo
 
-Open `index.html` in any modern browser to run the visualizer.
+**[Try the Live Demo](https://parsa-faraji.github.io/sorting-visualizer)** - No installation needed!
 
 ## How It Works
 
