@@ -1,8 +1,8 @@
 <div align="center">
 
-![Sorting Visualizer](https://socialify.git.ci/parsa-faraji/sorting-visualizer/image?description=1&font=Inter&language=1&name=1&owner=1&pattern=Floating%20Cogs&theme=Dark)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12&height=200&section=header&text=Sorting%20Visualizer&fontSize=45&fontAlignY=35&desc=Watch%20Algorithms%20In%20Action&descAlignY=55&animation=twinkling)
 
-# Sorting Algorithm Visualizer
+
 
 An interactive visualization tool for understanding how different sorting algorithms work. Watch algorithms sort arrays in real-time with beautiful animations.
 
