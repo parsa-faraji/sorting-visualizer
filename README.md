@@ -7,6 +7,7 @@
 An interactive visualization tool for understanding how different sorting algorithms work. Watch algorithms sort arrays in real-time with beautiful animations.
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge&logo=github)](https://parsa-faraji.github.io/sorting-visualizer)
+[![CI](https://github.com/parsa-faraji/sorting-visualizer/actions/workflows/ci.yml/badge.svg)](https://github.com/parsa-faraji/sorting-visualizer/actions)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
